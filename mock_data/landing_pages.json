@@ -1,0 +1,42 @@
+{
+  "data": [
+    {
+      "url": "https://luxurycondosmiami.com/penthouse-tour",
+      "status_code": 200,
+      "load_time_seconds": 1.8,
+      "mobile_friendly": true,
+      "active_ads": [
+        "349509876001",
+        "349509876003"
+      ]
+    },
+    {
+      "url": "https://luxurycondosmiami.com/features",
+      "status_code": 500,
+      "load_time_seconds": 0.0,
+      "mobile_friendly": false,
+      "active_ads": [
+        "349509876002"
+      ]
+    },
+    {
+      "url": "https://luxurycondosmiami.com/tour-booking",
+      "status_code": 200,
+      "load_time_seconds": 2.2,
+      "mobile_friendly": true,
+      "active_ads": [
+        "349509876006"
+      ]
+    },
+    {
+      "url": "https://miamisubdivision.com/register",
+      "status_code": 200,
+      "load_time_seconds": 7.4,
+      "mobile_friendly": true,
+      "active_ads": [
+        "349509876007",
+        "349509876008"
+      ]
+    }
+  ]
+}

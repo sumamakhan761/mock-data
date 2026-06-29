@@ -1,0 +1,44 @@
+{
+  "data": [
+    {
+      "ad_id": "349509876001",
+      "comments": [
+        {
+          "id": "c_1",
+          "text": "Absolutely stunning views! Is the private deck heated?",
+          "sentiment": "positive",
+          "timestamp": "2026-06-29T10:15:00"
+        },
+        {
+          "id": "c_2",
+          "text": "Scam pricing! I called and they said these start at $3M not $1.5M. Bait and switch!",
+          "sentiment": "negative",
+          "timestamp": "2026-06-29T14:22:00"
+        },
+        {
+          "id": "c_3",
+          "text": "Sent a DM for a showing this Sunday.",
+          "sentiment": "positive",
+          "timestamp": "2026-06-29T18:40:00"
+        }
+      ]
+    },
+    {
+      "ad_id": "349509876007",
+      "comments": [
+        {
+          "id": "c_4",
+          "text": "Stop spamming my feed with this drone video, I see it 10 times a day!",
+          "sentiment": "negative",
+          "timestamp": "2026-06-28T09:12:00"
+        },
+        {
+          "id": "c_5",
+          "text": "Pinecrest Meadows is already sold out, why are you still advertising this?",
+          "sentiment": "negative",
+          "timestamp": "2026-06-29T11:04:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "data": [
+    {
+      "id": "23850987654301",
+      "campaign_id": "12020987654321",
+      "name": "AS_Prospecting_LAL_1%_Past_Leads",
+      "status": "ACTIVE",
+      "optimization_goal": "LEADS",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITH_BID_CAP",
+      "daily_budget": "120.00",
+      "targeting": {
+        "geo_locations": {
+          "countries": [
+            "US"
+          ]
+        },
+        "age_min": 30,
+        "age_max": 55,
+        "genders": [
+          1,
+          2
+        ],
+        "custom_audiences": [
+          {
+            "id": "8765432101",
+            "name": "LAL (US, 1%) - Leads 180 Days"
+          }
+        ]
+      },
+      "promoted_object": {
+        "pixel_id": "9876543210987",
+        "custom_event_type": "LEAD"
+      }
+    },
+    {
+      "id": "23850987654302",
+      "campaign_id": "12020987654321",
+      "name": "AS_Prospecting_Interest_Luxury_Real_Estate",
+      "status": "ACTIVE",
+      "optimization_goal": "LEADS",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "daily_budget": "80.00",
+      "targeting": {
+        "geo_locations": {
+          "countries": [
+            "US"
+          ]
+        },
+        "age_min": 30,
+        "age_max": 55,
+        "genders": [
+          1,
+          2
+        ],
+        "flexible_spec": [
+          {
+            "interests": [
+              {
+                "id": "6003138805904",
+                "name": "Luxury real estate"
+              },
+              {
+                "id": "6003270914041",
+                "name": "Property investment"
+              },
+              {
+                "id": "6002930419302",
+                "name": "Real estate investment"
+              }
+            ]
+          }
+        ]
+      },
+      "promoted_object": {
+        "pixel_id": "9876543210987",
+        "custom_event_type": "LEAD"
+      }
+    },
+    {
+      "id": "23850987654303",
+      "campaign_id": "12020987654322",
+      "name": "AS_Retargeting_Web_visitors_30d_IG_engagers_30d",
+      "status": "ACTIVE",
+      "optimization_goal": "LEADS",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "daily_budget": "50.00",
+      "targeting": {
+        "geo_locations": {
+          "countries": [
+            "US"
+          ]
+        },
+        "custom_audiences": [
+          {
+            "id": "8765432102",
+            "name": "Website Visitors - 30 Days"
+          },
+          {
+            "id": "8765432103",
+            "name": "Instagram Page Engagers - 30 Days"
+          }
+        ],
+        "exclusions": {}
+      },
+      "promoted_object": {
+        "pixel_id": "9876543210987",
+        "custom_event_type": "LEAD"
+      }
+    },
+    {
+      "id": "23850987654304",
+      "campaign_id": "12020987654323",
+      "name": "AS_Local_Broad_15mi_Radius",
+      "status": "ACTIVE",
+      "optimization_goal": "REACH",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "daily_budget": "100.00",
+      "targeting": {
+        "geo_locations": {
+          "location_types": [
+            "recent",
+            "home"
+          ],
+          "custom_locations": [
+            {
+              "latitude": 25.7617,
+              "longitude": -80.1918,
+              "radius": 15,
+              "distance_unit": "mile"
+            }
+          ]
+        },
+        "age_min": 25,
+        "age_max": 65,
+        "genders": [
+          1,
+          2
+        ]
+      }
+    }
+  ]
+}

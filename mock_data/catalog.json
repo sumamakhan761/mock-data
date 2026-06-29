@@ -1,0 +1,25 @@
+{
+  "catalog": [
+    {
+      "id": "prop_penthouse_001",
+      "title": "Luxury Penthouse in Downtown Miami",
+      "price": "$2,450,000",
+      "availability": "UNDER_CONTRACT",
+      "link": "https://luxurycondosmiami.com/penthouse-tour"
+    },
+    {
+      "id": "prop_modern_kitchen_002",
+      "title": "Modern Oak Kitchen Condo",
+      "price": "$1,600,000",
+      "availability": "in stock",
+      "link": "https://luxurycondosmiami.com/features"
+    },
+    {
+      "id": "prop_pinecrest_meadows",
+      "title": "Pinecrest Meadows Subdivisions Lot 5 & 8",
+      "price": "$850,000",
+      "availability": "out of stock",
+      "link": "https://miamisubdivision.com/register"
+    }
+  ]
+}

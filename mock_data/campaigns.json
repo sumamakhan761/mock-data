@@ -1,0 +1,43 @@
+{
+  "data": [
+    {
+      "id": "12020987654321",
+      "account_id": "act_20485918230948",
+      "name": "CAM_LEAD_Luxury_Condos_Prospecting",
+      "status": "ACTIVE",
+      "objective": "OUTCOMES",
+      "buying_type": "AUCTION",
+      "daily_budget": "200.00",
+      "lifetime_budget": "0",
+      "start_time": "2026-05-26T01:31:51",
+      "stop_time": null,
+      "created_time": "2026-05-26T01:31:51"
+    },
+    {
+      "id": "12020987654322",
+      "account_id": "act_20485918230948",
+      "name": "CAM_LEAD_Luxury_Condos_Retargeting",
+      "status": "ACTIVE",
+      "objective": "OUTCOMES",
+      "buying_type": "AUCTION",
+      "daily_budget": "50.00",
+      "lifetime_budget": "0",
+      "start_time": "2026-05-31T01:31:51",
+      "stop_time": null,
+      "created_time": "2026-05-31T01:31:51"
+    },
+    {
+      "id": "12020987654323",
+      "account_id": "act_20485918230948",
+      "name": "CAM_AWARE_Subdivision_Launch_Local",
+      "status": "ACTIVE",
+      "objective": "OUTSTANDING_REACH",
+      "buying_type": "AUCTION",
+      "daily_budget": "100.00",
+      "lifetime_budget": "0",
+      "start_time": "2026-05-21T01:31:51",
+      "stop_time": null,
+      "created_time": "2026-05-21T01:31:51"
+    }
+  ]
+}

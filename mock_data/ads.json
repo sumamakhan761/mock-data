@@ -1,0 +1,124 @@
+{
+  "data": [
+    {
+      "id": "349509876001",
+      "campaign_id": "12020987654321",
+      "adset_id": "23850987654301",
+      "name": "AD_LAL_Penthouse_Walkthrough_Video",
+      "status": "ACTIVE",
+      "creative": {
+        "id": "4509876001",
+        "name": "Video walkthrough of Penthouse suite",
+        "title": "Tour the Ultimate Luxury Penthouse in Downtown Miami",
+        "body": "Experience breathtaking skyline views, Italian marble finishes, and resort-style amenities. Schedule your private tour today.",
+        "image_url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600",
+        "link_url": "https://luxurycondosmiami.com/penthouse-tour"
+      }
+    },
+    {
+      "id": "349509876002",
+      "campaign_id": "12020987654321",
+      "adset_id": "23850987654301",
+      "name": "AD_LAL_Modern_Kitchen_Carousel",
+      "status": "ACTIVE",
+      "creative": {
+        "id": "4509876002",
+        "name": "Carousel of modern kitchen & amenities",
+        "title": "Kitchens Designed for Connoisseurs",
+        "body": "Wolf appliances, custom oak cabinetry, and spacious layouts designed for entertaining. Swipe to see the residences.",
+        "image_url": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600",
+        "link_url": "https://luxurycondosmiami.com/features"
+      }
+    },
+    {
+      "id": "349509876003",
+      "campaign_id": "12020987654321",
+      "adset_id": "23850987654302",
+      "name": "AD_INT_Penthouse_Walkthrough_Video",
+      "status": "ACTIVE",
+      "creative": {
+        "id": "4509876001"
+      }
+    },
+    {
+      "id": "349509876004",
+      "campaign_id": "12020987654321",
+      "adset_id": "23850987654302",
+      "name": "AD_INT_Floor_Plan_Static_Image",
+      "status": "DISAPPROVED",
+      "creative": {
+        "id": "4509876003",
+        "name": "Static floor plan schematic",
+        "title": "Spacious 3 Bedroom / 3.5 Bathroom Floor Plans",
+        "body": "Download our detailed floor plans and find the layout that fits your lifestyle. Pricing starts at $1.5M.",
+        "image_url": "https://images.unsplash.com/photo-1506806732259-39c2d0268443?w=600",
+        "link_url": "https://luxurycondosmiami.com/floorplans"
+      },
+      "ad_review_feedback": {
+        "global": {
+          "Housing Opportunity Violation": "Your ad violates Facebook's Advertising Policy regarding housing. Ad targeting must not discriminate against protected classes or violate housing guidelines."
+        }
+      }
+    },
+    {
+      "id": "349509876005",
+      "campaign_id": "12020987654322",
+      "adset_id": "23850987654303",
+      "name": "AD_RT_Client_Testimonial_Video",
+      "status": "ACTIVE",
+      "creative": {
+        "id": "4509876004",
+        "name": "Video customer testimonial",
+        "title": "Why They Chose Luxury Condos Miami",
+        "body": "\"The buying process was seamless, and the views are absolutely unmatched!\" Hear from our actual buyers.",
+        "image_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600",
+        "link_url": "https://luxurycondosmiami.com/testimonials"
+      }
+    },
+    {
+      "id": "349509876006",
+      "campaign_id": "12020987654322",
+      "adset_id": "23850987654303",
+      "name": "AD_RT_Private_Tour_Static_Image",
+      "status": "ACTIVE",
+      "creative": {
+        "id": "4509876005",
+        "name": "Private tour request ad",
+        "title": "Book Your VIP Private Tour This Weekend",
+        "body": "Select units are ready for immediate viewing. Click to reserve your exclusive private showing of the property.",
+        "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600",
+        "link_url": "https://luxurycondosmiami.com/tour-booking"
+      }
+    },
+    {
+      "id": "349509876007",
+      "campaign_id": "12020987654323",
+      "adset_id": "23850987654304",
+      "name": "AD_LOCAL_Subdivision_Aerial_Drone",
+      "status": "ACTIVE",
+      "creative": {
+        "id": "4509876006",
+        "name": "Aerial drone shot of community site",
+        "title": "New Construction Homes in Miami's Most Desired Area",
+        "body": "Pre-construction pricing now open. Single family homes starting from the high $800k. Only 12 lots remaining.",
+        "image_url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600",
+        "link_url": "https://miamisubdivision.com/register"
+      }
+    },
+    {
+      "id": "349509876008",
+      "campaign_id": "12020987654323",
+      "adset_id": "23850987654304",
+      "name": "AD_LOCAL_Entrance_Rendering",
+      "status": "ACTIVE",
+      "creative": {
+        "id": "4509876007",
+        "name": "3D rendering of neighborhood entrance",
+        "title": "Welcome to Pinecrest Meadows",
+        "body": "Gated security, tree-lined avenues, and community parks. Build your dream home today. Pre-construction register open.",
+        "image_url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600",
+        "link_url": "https://miamisubdivision.com/register"
+      }
+    }
+  ]
+}
